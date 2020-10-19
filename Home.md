@@ -1,3 +1,3 @@
 Welcome to the LeaderMode wiki!
-* Weapons.
-* Roles.
+* [Weapons](https://github.com/xhsu/LeaderMode/wiki/Weapons).
+* [Roles](https://github.com/xhsu/LeaderMode/wiki/Roles).
