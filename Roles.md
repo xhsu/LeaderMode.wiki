@@ -49,7 +49,7 @@ The destiny of a *SWAT* is to defend his team, as the rock and frontier. He may 
 
 ## Role_Breacher
 Although currently *breacher* is a lack of a certain goal of his gameplay, but I feel like that the *breacher* should be a trap-based blocker. He could use his HE rounds to help an ongoing gunfight, or just trap the surrounding area.  
-* Designed: Initially I want this to be the breacher in real life or RainbowSix: Siege. But I was wrong. This is the GoldSrc engine.
+* Design: Initially I want this to be the breacher in real life or RainbowSix: Siege. But I was wrong. This is the GoldSrc engine.
 * Type: `ENFORCER?`
 * Skill Set:
 	> AOE damage inflictor.  
@@ -96,6 +96,9 @@ The goal of *sharpshooter* is quite simple and cold blood. Locate where the *god
 ***
 
 ## Role_Medic
+Really simple. Heal and overheal your teammate preparing or during a gunfight.
+* Design: Really, just that simple. Standard healer.
+* Type: `SUPPORTER`
 * Skill Set:
 	> Heal up teammates and elongate assault operations.  
 	`WeaponEnhance:		-`  
@@ -117,6 +120,9 @@ The goal of *sharpshooter* is quite simple and cold blood. Locate where the *god
 
 # TERs
 ## Role_Godfather
+Encourage his godchildren to fight like a beast, while he himself sitting in the back of the stage, watching all these nonsense shenanigans.
+* Design: A genuine special healer. Healing others will cost his own health. A key during assault preparations. Occasionally being a gunslinger in gunfights.
+* Type: `SUPPORTER`
 * Skill Set:
 	> Supporter, boost his teammates before their assault charging.  
 	> **_LUNA_**: Dual-pistol pending.  
@@ -138,6 +144,9 @@ The goal of *sharpshooter* is quite simple and cold blood. Locate where the *god
 ***
 
 ## Role_LeadEnforcer
+A berserker. The Last Blood. When he downs, there were nothing breaths, but silence itself.
+* Design: A copy of Swang Song from PAYDAY2. This role should be deeply focusing on breakthrough, 1 vs 1 solo, or cover/distraction.
+* Type: `ENFORCER`
 * Skill Set:
 	> Sacrifice himself to make a breakthrough point for the team.  
 	`WeaponEnhance:	CSkillDmgIncByHP`  
