@@ -49,7 +49,7 @@
 ### M200
 * Compact, light-weighted and portable sniper rifle for *Hitman*.
 ### AWP
-* Make sure your victims are hit like a truck.
+* Make sure your victims are hit like a truck. "If it took more than one shot... you weren't using a ~~Jakobs~~ AWP."
 ### SVD
 * Classical T weapon for gaming flavor. Good choice for mid-range sniping operations.
 ### PSG-1
