@@ -33,7 +33,7 @@
 ### P90
 * For players control their weapon really well and can continuously perform head-shot.
 ### VECTOR
-* [UNDETERMIND]
+* Need an SMG with both high fire rate and high damage? Go get a VECTOR. Accuracy? Just shoot him on his face.
 ***
 # Assault Rifles
 ### AK47
@@ -46,10 +46,10 @@
 * Accurate weapon, but not a sniper rifle. *OR IS IT?*. Designed for mid-to-far range but not damage-relied combat.
 ***
 # Sniper Rifles
-### M200
-* Compact, light-weighted and portable sniper rifle for *Hitman*.
-### AWP
-* Make sure your victims are hit like a truck. "If it took more than one shot... you weren't using a ~~Jakobs~~ AWP."
+### [PENDING]
+* Compact, light-weighted and portable bolt-action sniper rifle for *Hitman*.
+### L115A3
+* Make sure your victims are hit like a truck. "If it took more than one shot... you weren't using a ~~Jakobs~~ AW."
 ### SVD
 * Classical T weapon for gaming flavor. Good choice for mid-range sniping operations.
 ### PSG-1
