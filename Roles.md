@@ -1,6 +1,9 @@
 # CTs
 
 ## Role_Commander
+The goal of a *commander* is to be both a supporter and an assaulter. He can provide information regarding where the *Godfather* is, leading an assault when it's necessary, seizing weapons on the ground in exchange for money.  
+* Design: **_LUNA_**: Later, the *commander* should be the `Blocker` of the CT team. Since he has a shield, he presumably has some sort of ability to prevent enemies proceed.  
+* Type: `INTEL`  
 * Skill Set:
 	> Information center, lead of assault.  
 	> **_LUNA_**: will become a shield eventually.  
@@ -13,7 +16,7 @@
 	> Any.  
 	`Encouraged:	-`  
 	`Allowed:	[The rest part.], HE, FB, SG`  
-	`Penalized:	M14, SVD, Lmgs.`  
+	`Penalized:	M14, SVD, LSWs.`  
 
 * Weapon Style:  
 	`Regular.`
@@ -21,6 +24,9 @@
 ***
 
 ## Role_SWAT
+The destiny of a *SWAT* is to defend his team, as the rock and frontier. He may lead an assault, help his teammates regenerate armor. With his skill and a decent weapon, he has a great chance to win a solo gunfight, as long as his opponent is not the *Lead Enforcer*.  
+* Design: This role should deeply focus on the team breakthrough and 1 on 1 gunfight.
+* Type: `ENFORCER`
 * Skill Set:
 	> Heavy infantry and frontline-defender. Armour, protection & team ammunition supply.  
 	`WeaponEnhance:	-`  
@@ -42,6 +48,9 @@
 ***
 
 ## Role_Breacher
+Although currently *breacher* is a lack of a certain goal of his gameplay, but I feel like that the *breacher* should be a trap-based blocker. He could use his HE rounds to help an ongoing gunfight, or just trap the surrounding area.  
+* Designed: Initially I want this to be the breacher in real life or RainbowSix: Siege. But I was wrong. This is the GoldSrc engine.
+* Type: `ENFORCER?`
 * Skill Set:
 	> AOE damage inflictor.  
 	`WeaponEnhance:	CSkillExplosiveBullets`  
@@ -64,6 +73,9 @@
 ***
 
 ## Role_Sharpshooter
+The goal of *sharpshooter* is quite simple and cold blood. Locate where the *godfather* is, freeze him with your cryo grenade, and withdraw as if nothing else happened.  
+* Design: This role should deeply focus on hunting down the leader of the other team.
+* Type: `HUNTER`
 * Skill Set:
 	> Located, Freezed & Snip down.  
 	`WeaponEnhance:	CSkillEnfoceHeadshot`  
@@ -117,7 +129,7 @@
 	> Any.  
 	`Encouraged:	Pistols`  
 	`Allowed:	[The rest part.], HE, FB, SG`  
-	`Penalized:	M14, SVD, Lmgs.`  
+	`Penalized:	M14, SVD, LSWs.`  
 
 * Weapon Style:
 	> Dual pistols. Luxury skin.  
@@ -136,7 +148,7 @@
 * Weapon Choice:
 	> Any full-automatic firearms are welcomed.  
 	`Encouraged:	Shotguns, Smgs, Assault rifles`  
-	`Allowed:	Pistols, Lmgs, HE`  
+	`Allowed:	Pistols, LSWs, HE`  
 	`Penalized:	-`  
 
 * Weapon Style:
