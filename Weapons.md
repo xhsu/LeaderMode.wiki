@@ -1,4 +1,3 @@
-[UNDER CONSTRUCTION]
 # Pistols
 ### G18C
 * Use pistol slot to store a de facto SMG.
