@@ -45,7 +45,7 @@
 * Accurate weapon, but not a sniper rifle. *OR IS IT?*. Designed for mid-to-far range but not damage-relied combat.
 ***
 # Sniper Rifles
-### [PENDING]
+### SRS
 * Compact, light-weighted and portable bolt-action sniper rifle for *Hitman*.
 ### L115A3
 * Make sure your victims are hit like a truck. "If it took more than one shot... you weren't using a ~~Jakobs~~ AW."
