@@ -193,7 +193,7 @@ A berserker. The Last Blood. When he downs, there were nothing breaths, but sile
 Stalker. Find out where the *commander* is, sneaky bypass his guards, reveal and kill.  
 * Design: Carefully move, silence himself, minimize his trail.  
 > **_LUNA_**: Initially he contains a skill which related to some percentage chance action. An e-sport game should not contain any form of uncertainty but player skill. Therefore, the silencer-depending critical hit skill would eventually be removed, and the silencer itself should only be a weapon-dependent flavor attachment. Of course, the gunfire audible range is reduced.  
-* Type: `HUNTER & INTEL*  
+* Type: `HUNTER & INTEL`  
 * Skill Set:
 	> Information collector, sneaky approach, hit & run.  
 	`WeaponEnhance:	CSkillCriticalHit`  
@@ -215,8 +215,8 @@ Stalker. Find out where the *commander* is, sneaky bypass his guards, reveal and
 
 ## Role_Arsonist
 Place fire at every inch of the map.  
-* Design: To be honest, this is genuinely a dupe of *mad scientist*. However, the differences still exist. *Mad scientist* focus on drag the enemies down, whereas *arsonist* drag them down and have them killed. I am not sure whether this role should be re-design.
-* Type: *BLOCKER*
+* Design: To be honest, this is genuinely a dupe of *mad scientist*. However, the differences still exist. *Mad scientist* focus on drag the enemies down, whereas *arsonist* drag them down and have them killed. I am not sure whether this role should be re-design.  
+* Type: `BLOCKER`  
 * Skill Set:
 	> Blocker. Trap, damage & weaken enemies.  
 	`WeaponEnhance:	CSkillIncendiaryAmmo`  
