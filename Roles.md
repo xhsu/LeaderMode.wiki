@@ -167,7 +167,8 @@ A berserker. The Last Blood. When he downs, there were nothing breaths, but sile
 ***
 
 ## Role_MadScientist
-Design: For player not doing well in gunfight, but good at dodge and escape. The goal of this role is to harrist enemies.
+* Design: For players who are not doing well in a gunfight, but good at dodge and escape. The goal of this role is to harass enemies, prevent their proceed. They should only capable of slow the enemies down, not killing them all.  
+* Type: `BLOCKER`  
 * Skill Set:
 	> Blocker. Drag & slow the other team down. Occasionally weaken them.  
 	`WeaponEnhance:	CSkillTaserGun`  
@@ -189,6 +190,9 @@ Design: For player not doing well in gunfight, but good at dodge and escape. The
 ***
 
 ## Role_Assassin [Hitman]
+Stalker. Find out where the *commander* is, sneaky bypass his guards, reveal and kill.  
+* Design: Carefully move, silence himself, minimize his trail.  
+> **_LUNA_**: Initially he contains a skill which related to some percentage chance action. An e-sport game should not contain any form of uncertainty but player skill. Therefore, the silencer-depending critical hit skill would eventually be removed, and the silencer itself should only be a weapon-dependent flavor attachment. Of course, the gunfire range is still downed.  
 * Skill Set:
 	> Information collector, sneaky approach, hit & run.  
 	`WeaponEnhance:	CSkillCriticalHit`  
