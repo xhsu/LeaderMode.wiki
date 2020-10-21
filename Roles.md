@@ -74,7 +74,7 @@ Although currently *breacher* is a lack of a certain goal of his gameplay, but I
 
 ## Role_Sharpshooter
 The goal of *sharpshooter* is quite simple and cold blood. Locate where the *godfather* is, freeze him with your cryo grenade, and withdraw as if nothing else happened.  
-* Design: This role should deeply focus on hunting down the leader of the other team.
+* Design: This role should deeply focus on hunting down the leader of the other team. From a far distance, especially.
 * Type: `HUNTER`
 * Skill Set:
 	> Located, Freezed & Snip down.  
@@ -145,7 +145,7 @@ Encourage his godchildren to fight like beasts, while he himself sitting in the 
 
 ## Role_LeadEnforcer
 A berserker. The Last Blood. When he downs, there were nothing breaths, but silence itself.
-* Design: A copy of Swang Song from PAYDAY2. This role should be deeply focusing on breakthrough, 1 vs 1 solo, or cover/distraction.
+* Design: A copy of Swang Song from PAYDAY2. This role should be deeply focusing on breakthrough, 1 vs 1 solo, or cover/distraction. Using the invincible time to forcing others to leave the combat zone is also a great tactic.
 * Type: `ENFORCER`
 * Skill Set:
 	> Sacrifice himself to make a breakthrough point for the team.  
@@ -192,7 +192,8 @@ A berserker. The Last Blood. When he downs, there were nothing breaths, but sile
 ## Role_Assassin [Hitman]
 Stalker. Find out where the *commander* is, sneaky bypass his guards, reveal and kill.  
 * Design: Carefully move, silence himself, minimize his trail.  
-> **_LUNA_**: Initially he contains a skill which related to some percentage chance action. An e-sport game should not contain any form of uncertainty but player skill. Therefore, the silencer-depending critical hit skill would eventually be removed, and the silencer itself should only be a weapon-dependent flavor attachment. Of course, the gunfire range is still downed.  
+> **_LUNA_**: Initially he contains a skill which related to some percentage chance action. An e-sport game should not contain any form of uncertainty but player skill. Therefore, the silencer-depending critical hit skill would eventually be removed, and the silencer itself should only be a weapon-dependent flavor attachment. Of course, the gunfire audible range is reduced.  
+* Type: `HUNTER & INTEL*  
 * Skill Set:
 	> Information collector, sneaky approach, hit & run.  
 	`WeaponEnhance:	CSkillCriticalHit`  
@@ -213,6 +214,9 @@ Stalker. Find out where the *commander* is, sneaky bypass his guards, reveal and
 ***
 
 ## Role_Arsonist
+Place fire at every inch of the map.  
+* Design: To be honest, this is genuinely a dupe of *mad scientist*. However, the differences still exist. *Mad scientist* focus on drag the enemies down, whereas *arsonist* drag them down and have them killed. I am not sure whether this role should be re-design.
+* Type: *BLOCKER*
 * Skill Set:
 	> Blocker. Trap, damage & weaken enemies.  
 	`WeaponEnhance:	CSkillIncendiaryAmmo`  
