@@ -120,7 +120,7 @@ Really simple. Heal and overheal your teammate preparing or during a gunfight.
 
 # TERs
 ## Role_Godfather
-Encourage his godchildren to fight like a beast, while he himself sitting in the back of the stage, watching all these nonsense shenanigans.
+Encourage his godchildren to fight like beasts, while he himself sitting in the back of the stage, watching all these nonsense shenanigans.
 * Design: A genuine special healer. Healing others will cost his own health. A key during assault preparations. Occasionally being a gunslinger in gunfights.
 * Type: `SUPPORTER`
 * Skill Set:
@@ -167,6 +167,7 @@ A berserker. The Last Blood. When he downs, there were nothing breaths, but sile
 ***
 
 ## Role_MadScientist
+Design: For player not doing well in gunfight, but good at dodge and escape. The goal of this role is to harrist enemies.
 * Skill Set:
 	> Blocker. Drag & slow the other team down. Occasionally weaken them.  
 	`WeaponEnhance:	CSkillTaserGun`  
