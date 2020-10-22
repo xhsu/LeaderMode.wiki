@@ -1,0 +1,1 @@
+Regarding the term: [Electronic Sights](http://ultimak.com/understandinge-sights.htm)
