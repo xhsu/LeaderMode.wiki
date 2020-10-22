@@ -8,8 +8,8 @@ The rule of attachment selection is quite simple: match the art design of weapon
 * Silencer. `all` `-DEAGLE`
 
 ### Shotguns
-* Laser. `universal`
-* EoT. `universal`
+* Laser. `all`
+* Standard holographic optic. `all`
 * Compensator. `AA12`
 
 ### SMGs, Assault Rifles & LSWs
