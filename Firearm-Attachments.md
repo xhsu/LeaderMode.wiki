@@ -19,4 +19,5 @@
 
 # Sniper Rifles
 * Default scope. `universal`
+* Muzzle breaker. `SRS` `L115A3`
 * Silencer. `universal`
