@@ -6,7 +6,7 @@
 
 # Shotguns
 * Laser. `universal`
-* Optical sight. `universal`
+* EoT. `universal`
 * Compensator. `AA12`
 
 # SMGs, Assault Rifles & LSWs
