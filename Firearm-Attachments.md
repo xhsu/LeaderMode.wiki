@@ -9,11 +9,11 @@
 * Compensator. `AA12`
 
 # SMGs, Assault Rifles & LSWs
-* Laser. `universal`
+* Laser. `smg` `assault rifles` `lsw`
 * ACOG. `assault rifles`
 * EoT. `smg` `lsw`
 * Holographic sight. `assault rifles`
-* Compensator. `universal`
+* Compensator. `smg` `assault rifles` `lsw`
 * Silencer. `smg` `assault rifles`
 
 # Sniper Rifles
