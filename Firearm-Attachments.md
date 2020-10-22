@@ -2,10 +2,10 @@ The rule of attachment selection is quite simple: match the art design of weapon
 > `Factory choice` > `State's/Organisation's choice` > `Universal attachments in markets`
 ***
 ### Pistols
-* Laser. `universal`
-* Optical sight. `universal` `-DEAGLE`
+* Laser. `all`
+* Optical sight. `all` `-DEAGLE`
 * Compensator. `G18C`
-* Silencer. `universal` `-DEAGLE`
+* Silencer. `all` `-DEAGLE`
 
 ### Shotguns
 * Laser. `universal`
@@ -14,15 +14,15 @@ The rule of attachment selection is quite simple: match the art design of weapon
 
 ### SMGs, Assault Rifles & LSWs
 * Laser. `smg` `assault rifles` `lsw`
-* ACOG. `assault rifles` `-XM8`
-* EoT. `smg` `lsw`
-* Holographic sight. `assault rifles`
+* Scope [high magnified optic]. `XM8`
+* ACOG [low magnified optic]. `assault rifles` `-XM8`
+* Holographic sight [standard size holographic optic]. `assault rifles`
+* EoT [compact holographic optic]. `smg` `lsw`
 * Compensator. `smg` `assault rifles` `lsw`
 * Silencer. `smg` `assault rifles`
-* Precision barrel `VECTOR`
-* XM8 Designated Marksmen 4X Sight (Advanced Magnified Optic/AMO) `XM8`
+* Precision barrel. `VECTOR` `XM8`
 
 ### Sniper Rifles
-* Default scope. `universal`
+* Scope. `all`
 * Muzzle breaker. `SRS` `L115A3`
-* Silencer. `universal`
+* Silencer. `all`
