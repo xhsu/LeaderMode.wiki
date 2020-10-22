@@ -1,6 +1,7 @@
 # Pistols
 * Laser. `universal`
 * Optical sight. `universal` `-DEAGLE`
+* Compensator. `G18C`
 * Silencer. `universal` `-DEAGLE`
 
 # Shotguns
@@ -17,6 +18,5 @@
 * Silencer. `smg` `assault rifles`
 
 # Sniper Rifles
-* Laser. `universal`
 * Default scope. `universal`
 * Silencer. `universal`
