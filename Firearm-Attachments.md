@@ -14,10 +14,10 @@ The rule of attachment selection is quite simple: match the art design of weapon
 
 ### SMGs, Assault Rifles & LSWs
 * Laser. `smg` `assault rifles` `lsw`
-* Scope [high magnified optic]. `XM8`
-* ACOG [low magnified optic]. `assault rifles` `-XM8`
-* Holographic sight [standard size holographic optic]. `assault rifles`
-* EoT [compact holographic optic]. `smg` `lsw`
+* High magnified optic. `XM8`
+* Low magnified optic. `assault rifles` `-XM8`
+* Standard holographic optic. `assault rifles`
+* Compact holographic optic. `smg` `lsw`
 * Compensator. `smg` `assault rifles` `lsw`
 * Silencer. `smg` `assault rifles`
 * Precision barrel. `VECTOR` `XM8`
