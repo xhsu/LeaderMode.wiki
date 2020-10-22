@@ -1,5 +1,5 @@
 The rule of attachment selection is quite simple: match the art design of weapon mesh. Generally speaking, we are following rules like this:
-> `Factory choice` > `National/Organizational choice` > `Market universal attachments`
+> `Factory choice` > `State's/Organisation's choice` > `Universal attachments in markets`
 ***
 ### Pistols
 * Laser. `universal`
