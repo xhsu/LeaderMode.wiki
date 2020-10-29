@@ -10,7 +10,7 @@
 <details>
   <summary>Archived Change-logs</summary>
 
-- [x] [~~**BUGFIX**: Aiming should reduce spread.~~](https://github.com/xhsu/LeaderMode/commit/0b5bd6461a95b90d3a25d608051b6b6180ff0b96)
+- [x] [**BUGFIX**: Aiming should reduce spread.](https://github.com/xhsu/LeaderMode/commit/0b5bd6461a95b90d3a25d608051b6b6180ff0b96)
 </details>
 
 ### FN57
