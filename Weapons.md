@@ -14,9 +14,9 @@
 <details>
   <summary>Archived Change-logs</summary>
 
-  - [x] [~~**BUGFIX**: Aiming should reduce spread.~~](https://github.com/xhsu/LeaderMode/commit/0b5bd6461a95b90d3a25d608051b6b6180ff0b96)
-  - [X] [~~**POLISH**: Remove constant CalcBodyParam() call in Think() if the new method works on FN57~~.](https://github.com/xhsu/LeaderMode/commit/142a00d8670b08114d5aff19cdc2bc62cb74cd0d)
-  - [X] [~~**BUGFIX**: Apply silencer gun volume accordingly~~.](https://github.com/xhsu/LeaderMode/commit/9b5a346e2e05448721858e0dcd881e3bfb2b60a1)
+  - [x] [**BUGFIX**: Aiming should reduce spread.](https://github.com/xhsu/LeaderMode/commit/0b5bd6461a95b90d3a25d608051b6b6180ff0b96)
+  - [X] [**POLISH**: Remove constant CalcBodyParam() call in Think() if the new method works on FN57.](https://github.com/xhsu/LeaderMode/commit/142a00d8670b08114d5aff19cdc2bc62cb74cd0d)
+  - [X] [**BUGFIX**: Apply silencer gun volume accordingly.](https://github.com/xhsu/LeaderMode/commit/9b5a346e2e05448721858e0dcd881e3bfb2b60a1)
 </details>
 
 ***
