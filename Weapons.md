@@ -7,6 +7,12 @@
 * Use pistol slot to store a de facto sniper rifle.
 ### DEAGLE
 * Designed for players who want a pistol hit like a truck and just don't care about other attributes.
+<details>
+  <summary>Archived Change-logs</summary>
+
+- [x] [~~**BUGFIX**: Aiming should reduce spread.~~](https://github.com/xhsu/LeaderMode/commit/0b5bd6461a95b90d3a25d608051b6b6180ff0b96)
+</details>
+
 ### FN57
 * A stable accurate weapon designed for players who perform pistol mid-range combats a lot.
 ### M45A1
