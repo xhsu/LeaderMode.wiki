@@ -17,6 +17,11 @@
 * For *arsonists* and players only use their primary weapon for occasional close-range combat.
 ### M1014
 * In between of KSG12 and AA12. An economic-friendly choice. 
+# A collapsible section with markdown
+<details>
+	<summary>Archived Change-logs</summary>
+- [x] **BUGFIX**: Behaviour checking: left click during m_iClip == 0 && bpammo > 0.
+</details>
 ### AA12
 * Best choice for heavy DPS-relied roles and players. Oh, of course, their skills have to work with *Shotguns*. A good friend of murder-and-run operation.
 ***
