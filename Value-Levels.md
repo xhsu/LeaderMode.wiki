@@ -1,11 +1,40 @@
 # Damage
-* Formula: f(x) = POWER(1.4, x) * 20
+* Formula: `f(x) = POWER(1.4, x) * 20`
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
 |20~27|1|Low|
 |28~38|2|Moderate-low|
 |39~54|3|Moderate|
-|55~76|4|Moderate-High|
+|55~76|4|Moderate-high|
 |77~107|5|High|
 |108~151|6|Extremely High|
+
+# Mobility/Reload time
+* The baseline of reload time, i.e. this _Extremely High_ time is defined by the sum of _Draw_ and _Holster_.
+> **_Gaz_**: Remember - switching to your pistol is always faster than reloading. All right Soap, come this way. Using your knife is even faster than switching to your pistol. Knife the watermelon.
+
+|Time|Level|Description|
+|:-:|:-:|:--|
+|3.5|1|Low|
+|3.08|2|Moderate-low|
+|2.66|3|Moderate|
+|2.24|4|Moderate-high|
+|1.82|5|High|
+|1.4|6|Extremely High|
+
+# Precision/Spread
+* When it applies to pistols, multiply by 10.
+> Aiming: `-75%`  
+> Stand: `0%`  
+> Walk: `+100%`  
+> Jump: `+400%`  
+
+|Spread|Level|Description|
+|:-:|:-:|:--|
+|<0.0025|1|Low|
+|0.0025~0.01|2|Moderate-low|
+|0.01~0.0175|3|Moderate|
+|0.0175~0.025|4|Moderate-high|
+|0.025~0.0325|5|High|
+|0.0325~0.04|6|Extremely High|
