@@ -1,5 +1,5 @@
 # Damage
-* Formula: `f(x) = POWER(1.4, x) * 20`
+* Formula: $1.4^x \times 20$
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
