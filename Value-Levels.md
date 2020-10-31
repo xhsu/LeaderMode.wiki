@@ -1,5 +1,5 @@
 # Damage
-* Formula: $ \Gamma(z) = \int_0^\infty t^{z-1}e^{-t}dt\,. $
+* Formula: $\sum_{i=0}^N{X_i}$
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
