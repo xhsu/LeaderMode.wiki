@@ -1,5 +1,5 @@
 # Damage
-* Formula: $\sum_{i=0}^N{X_i}$
+* Formula: $\alpha$
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
