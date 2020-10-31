@@ -1,5 +1,5 @@
 # Damage
-* Formula: $1.4^x \times 20$
+* Formula: $ \Gamma(z) = \int_0^\infty t^{z-1}e^{-t}dt\,. $
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
