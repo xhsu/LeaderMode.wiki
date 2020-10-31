@@ -1,5 +1,8 @@
 # Damage
 * Formula: `f(x) = POWER(1.4, x) * 20`
+* **LUNA**: As for the exponential model, perhaps we can use a formula: `damage * (base ^ -distance)`
+* In that case, we can have some beautiful curve. For example, let the base equal 1.0013873, the damage will be halved at 500.
+* Halved point formula: `root[distance](2)`
 
 |Damage|Level|Description|
 |:-:|:-:|:--|
