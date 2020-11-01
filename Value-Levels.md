@@ -29,9 +29,10 @@
 # Precision/Spread
 * When it applies to pistols, multiply by 10.
 > Aiming: `-75%`  
-> Stand: `0%`  
-> Walk: `+100%`  
-> Jump: `+400%`  
+> Ducking: `-25%`  
+> Standing: `0%`  
+> Walking: `+100%`  
+> Jumping: `+400%`  
 
 |Spread|Level|Description|
 |:-:|:-:|:--|
