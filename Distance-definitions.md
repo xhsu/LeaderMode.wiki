@@ -10,8 +10,8 @@
 > @**cs_assault**: warehouse front gate to backdoor. (1400)  
 > @**cs_assault**: warehouse second floor (broader side vs. narrow side) combat. (1300)  
 * SMG/Shotgun distances
-> @**cs_assault**: the alley. (900)
-> @**cs_assault**: slope, inside the warehouse. (900)
-> @**cs_assault**: front gate towards second floor (narrow side). (700)
-> @**cs_assault**: second floor (broader side) to admin. (1150)
+> @**cs_assault**: the alley. (900)  
+> @**cs_assault**: slope, inside the warehouse. (900)  
+> @**cs_assault**: front gate towards second floor (narrow side). (700)  
+> @**cs_assault**: second floor (broader side) to admin. (1150)  
 * LSW distances
