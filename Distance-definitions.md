@@ -1,3 +1,5 @@
+Why we need these?  
+> We have to determind the usual combat distance of these types, with which can we make a balanced weapon damage data.  
 ***
 * Sniper distances: 2400 inches
 > @**cs_assault**: bridge to the alley. (2400)  
