@@ -36,9 +36,9 @@
 
 |Spread|Level|Description|
 |:-:|:-:|:--|
-|<0.0025|1|Low|
-|0.0025~0.01|2|Moderate-low|
-|0.01~0.0175|3|Moderate|
-|0.0175~0.025|4|Moderate-high|
-|0.025~0.0325|5|High|
-|0.0325~0.04|6|Extremely High|
+|<0.0025|1|Extremely High|
+|0.0025~0.01|2|High|
+|0.01~0.0175|3|Moderate-high|
+|0.0175~0.025|4|Moderate|
+|0.025~0.0325|5|Moderate-low|
+|0.0325~0.04|6|Low|
