@@ -1,17 +1,18 @@
 # Damage
-* Formula: `f(x) = POWER(1.4, x) * 20`
-* **LUNA**: As for the exponential model, perhaps we can use a formula: `damage * (base ^ -distance)`
-* In that case, we can have some beautiful curve. For example, let the base equal 1.0013873, the damage will be halved at 500.
-* Halved point formula: `root[distance](2)`
+* Each player has 100 HP, therefore, the most rational way to rank damage level should be _"How many shots do I need to gun down someone?"_
+* Hence, we have _level VI_ representing 1-shot-to-kill, and _level I_ represents 6 or more shots to kill.
+* **LUNA**: As for the exponential model, perhaps we can use a formula: `damage * (base ^ (-distance / constant))`
+* The `constant` here is used to amplify the `base` number.
+* `base = decay_to_percentage ^ (-constant / distance_decay_to)`
 
-|Damage|Level|Description|
-|:-:|:-:|:--|
-|20~27|1|Low|
-|28~38|2|Moderate-low|
-|39~54|3|Moderate|
-|55~76|4|Moderate-high|
-|77~107|5|High|
-|108~151|6|Extremely High|
+|Damage|Level|Description|Shots to kill|
+|:-:|:-:|:--|:-:|
+|1~19|I|Low|>=6|
+|20~24|II|Moderate-low|5|
+|25~32|III|Moderate|4|
+|33~49|IV|Moderate-high|3|
+|50~99|V|High|2|
+|>=100|VI|Extremely High|1|
 
 # Mobility/Reload time
 * The baseline of reload time, i.e. this _Extremely High_ time is defined by the sum of _Draw_ and _Holster_.
@@ -28,17 +29,29 @@
 
 # Precision/Spread
 * When it applies to pistols, multiply by 10.
-> Aiming: `-75%`  
+* Shotgun has a constant spread value under any circumstance.
+* When having shotguns or sniper rifles ranked, multiply their baseline by 10.
+> Aiming: `-90%`  
+>> Sniper rifles: `-75%`  
+>> Shotguns: `0%`  
+
 > Ducking: `-25%`  
+>> Shotguns: `0%`  
+
 > Standing: `0%`  
+
 > Walking: `+100%`  
+>> SMGs: `0%`  
+>> Shotguns: `0%`  
+
 > Jumping: `+400%`  
+>> Shotguns: `0%`  
 
 |Spread|Level|Description|
 |:-:|:-:|:--|
-|<0.0025|1|Extremely High|
-|0.0025~0.01|2|High|
-|0.01~0.0175|3|Moderate-high|
-|0.0175~0.025|4|Moderate|
-|0.025~0.0325|5|Moderate-low|
-|0.0325~0.04|6|Low|
+|<0.025|I|Extremely High|
+|0.025~0.1|II|High|
+|0.1~0.175|III|Moderate-high|
+|0.175~0.25|IV|Moderate|
+|0.25~0.325|V|Moderate-low|
+|0.325~0.4|VI|Low|
